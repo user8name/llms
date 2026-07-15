@@ -1,0 +1,111 @@
+{
+  "projectType": "saas",
+  "projectName": "固联门业",
+  "projectDescription": "成都固联门业有限公司是专业从事工业提升门、快速卷帘门、堆积门、卸货平台及门封门套等仓储物流设备研发、生产、销售与安装的综合型企业。",
+  "theme": "almond",
+  "primaryColor": "#744042",
+  "lightColor": "#0f1116",
+  "darkColor": "#e2e1e2",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "产品中心",
+        "groups": [
+          {
+            "group": "工业滑升门",
+            "pages": [
+              "products/industrial-sectional-door",
+              "products/electric-lift-door",
+              "products/warehouse-lift-door"
+            ]
+          },
+          {
+            "group": "快速门系列",
+            "pages": [
+              "products/high-speed-door",
+              "products/stacking-door",
+              "products/electric-rolling-door"
+            ]
+          },
+          {
+            "group": "门封门套",
+            "pages": [
+              "products/foam-dock-shelter",
+              "products/mechanical-dock-shelter",
+              "products/inflatable-dock-shelter"
+            ]
+          },
+          {
+            "group": "卸货平台",
+            "pages": [
+              "products/fixed-dock-leveler"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "解决方案",
+        "groups": [
+          {
+            "group": "行业应用",
+            "pages": [
+              "solutions/cold-chain",
+              "solutions/food-pharma",
+              "solutions/logistics-warehouse",
+              "solutions/manufacturing"
+            ]
+          },
+          {
+            "group": "工程案例",
+            "pages": [
+              "cases/overview",
+              "cases/selected-cases"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "服务支持",
+        "groups": [
+          {
+            "group": "选型指南",
+            "pages": [
+              "support/how-to-choose",
+              "support/installation-guide",
+              "support/maintenance"
+            ]
+          },
+          {
+            "group": "关于固联",
+            "pages": [
+              "about/company",
+              "about/contact"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "工业提升门（工业滑升门、电动提升门、仓库提升门）",
+    "快速卷帘门（高速启闭，开启速度1.0-2.0m/s，支持多种感应方式）",
+    "堆积门（抗风8-10级，适用超大洞口，PVC涂层聚酯纤维门帘）",
+    "电动卷帘门（结构简单、性价比高，适用厂房车间）",
+    "门封门套（海绵门封、机械门封、充气门封，用于装卸月台密封）",
+    "固定登车桥（液压驱动，承重6-12吨，消除月台高度差）",
+    "免费上门测量与定制化方案设计",
+    "ISO9001质量管理体系，50余项产品专利",
+    "15年行业经验，服务超2000家客户",
+    "省内12小时到场，终身技术支持"
+  ],
+  "publicApiSurface": [
+    "工业滑升门：门板厚度40-80mm，启闭速度0.6-1.2m/s，抗风压≥1.5kN/m²，保温系数K≤1.8W/(m²·K)",
+    "快速卷帘门：开启速度1.0-2.0m/s，气密性2级，运行寿命50-100万次",
+    "堆积门：开启速度0.8-1.6m/s，抗风8-10级，日使用频率最高1000次",
+    "电动卷帘门：抗风10级，支持雷达/地磁/遥控等感应方式",
+    "固定登车桥：载荷6000-12000kg，升降行程350-450mm，高度调节精度±5mm",
+    "充气门封：0.5秒完成膨胀，间隙容忍±10cm，工作温度-40℃至+90℃",
+    "海绵门封：压缩比70%-75%，工作温度-35℃至+90℃，抗拉力>550N",
+    "服务热线：18011373782（24小时）"
+  ]
+}

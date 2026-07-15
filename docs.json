@@ -1,72 +1,102 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mintlify Starter Kit",
+  "name": "固联门业",
+  "theme": "almond",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#744042",
+    "light": "#0f1116",
+    "dark": "#e2e1e2"
   },
-  "favicon": "/favicon.svg",
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
+  "favicon": "https://media.brand.dev/5797aede-1f46-4d97-a36d-205657ce3d8d.png",
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "https://media.brand.dev/09607f66-9af2-4ed8-9d0e-2d3fd5483576.jpg",
+    "dark": "https://media.brand.dev/09607f66-9af2-4ed8-9d0e-2d3fd5483576.jpg"
   },
   "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
-      }
-    ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "联系我们",
+      "href": "https://www.gulianmy.com/contact/"
     }
   },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "产品中心",
+        "groups": [
+          {
+            "group": "工业滑升门",
+            "pages": [
+              "products/industrial-sectional-door",
+              "products/electric-lift-door",
+              "products/warehouse-lift-door"
+            ]
+          },
+          {
+            "group": "快速门系列",
+            "pages": [
+              "products/high-speed-door",
+              "products/stacking-door",
+              "products/electric-rolling-door"
+            ]
+          },
+          {
+            "group": "门封门套",
+            "pages": [
+              "products/foam-dock-shelter",
+              "products/mechanical-dock-shelter",
+              "products/inflatable-dock-shelter"
+            ]
+          },
+          {
+            "group": "卸货平台",
+            "pages": [
+              "products/fixed-dock-leveler"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "解决方案",
+        "groups": [
+          {
+            "group": "行业应用",
+            "pages": [
+              "solutions/cold-chain",
+              "solutions/food-pharma",
+              "solutions/logistics-warehouse",
+              "solutions/manufacturing"
+            ]
+          },
+          {
+            "group": "工程案例",
+            "pages": [
+              "cases/overview",
+              "cases/selected-cases"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "服务支持",
+        "groups": [
+          {
+            "group": "选型指南",
+            "pages": [
+              "support/how-to-choose",
+              "support/installation-guide",
+              "support/maintenance"
+            ]
+          },
+          {
+            "group": "关于固联",
+            "pages": [
+              "about/company",
+              "about/contact"
+            ]
+          }
+        ]
+      }
     ]
-  },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
   }
 }
